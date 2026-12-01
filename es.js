@@ -1,5 +1,6 @@
 // Spanish copy shared by the interface, project descriptions and career history.
 const SPANISH = {
+  "CV (PDF)": "Currículum (PDF)",
   "From layout to playable location": "Del esquema al escenario jugable",
   "Narrative campaign · Level design & coordination": "Campaña narrativa · Diseño de niveles y coordinación",
   "Level design": "Diseño de niveles",
