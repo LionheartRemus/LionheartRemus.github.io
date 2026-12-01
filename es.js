@@ -164,7 +164,7 @@ const SPANISH = {
   "Zoom out": "Reducir",
   "Zoom in": "Ampliar",
   "Loading…": "Cargando…",
-  "I design locations and gameplay systems. I prototype and develop new mechanics, working across player flow, pacing, balance and technical implementation.": "Diseño escenarios y sistemas de juego. Creo prototipos y desarrollo nuevas mecánicas, trabajando en el recorrido del jugador, el ritmo, el balance y la implementación técnica.",
+  "I design locations and gameplay systems. I prototype and develop new mechanics, working across player flow, pacing, balance and technical implementation. I am currently developing my own Action RPG in UE5.": "Diseño escenarios y sistemas de juego. Creo prototipos y desarrollo nuevas mecánicas, trabajando en el recorrido del jugador, el ritmo, el balance y la implementación técnica. Actualmente estoy desarrollando mi propio RPG de acción en UE5.",
   "State Machines, animation tuning, AI prototyping and combat design.": "Trabajo con máquinas de estados, ajuste de animaciones, prototipado de IA y diseño de combate.",
   "Prototyping and optimization of gameplay logic.": "Prototipado y optimización de la lógica de juego.",
   "Gameplay location / Player flow": "Escenario jugable / Recorrido del jugador",
