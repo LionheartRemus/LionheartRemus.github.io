@@ -1,5 +1,10 @@
 // Spanish copy shared by the interface, project descriptions and career history.
 const SPANISH = {
+  "Mechanics and tools in action": "Mecánicas y herramientas en acción",
+  "Prototyping gameplay mechanics": "Prototipo mecánicas de juego",
+  "Building tools": "Creo herramientas",
+  "Open video": "Abrir vídeo",
+  "Case studies": "Casos de estudio",
   "CV (PDF)": "Currículum (PDF)",
   "From layout to playable location": "Del esquema al escenario jugable",
   "Narrative campaign · Level design & coordination": "Campaña narrativa · Diseño de niveles y coordinación",
