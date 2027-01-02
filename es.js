@@ -1,8 +1,9 @@
 // Spanish copy shared by the interface, project descriptions and career history.
 const SPANISH = {
-  "Mechanics and tools in action": "Mecánicas y herramientas en acción",
-  "Prototyping gameplay mechanics": "Prototipo mecánicas de juego",
-  "Building tools": "Creo herramientas",
+  "Mechanics and tools": "Mecánicas y herramientas",
+  "Dice-based autobattler prototype in UE5": "Prototipo de autobatalla con dados en UE5",
+  "My own animation studio: editing existing animations, creating new ones, quick previews and export to the engine": "Mi propio estudio de animación: edición de animaciones existentes, creación de nuevas, previsualización rápida y exportación al motor",
+  "Prototyping & Implementation": "Prototipado e implementación",
   "Open video": "Abrir vídeo",
   "Case studies": "Casos de estudio",
   "CV (PDF)": "Currículum (PDF)",
